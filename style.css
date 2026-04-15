@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(234, 206, 244, 0.422);
+   overflow: hidden;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: purple;
+    color: white;
+}
+
+.main{
+/* width: 100%; */
+/* height: 100%; */
+}
+
+.menu{
+    display: flex;
+    gap: 25px;
+/* width: 100%; */
+align-items: center;
+justify-content: center;
+
+}
+
+.menu p:hover{
+    outline: 2px solid darkmagenta;
+    color: black;
+    background-color: rgb(207, 135, 207);
+}
+
+.menu p{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: purple;
+    text-align: center;
+    padding: 40px 5px;
+    margin-top: 50px;
+    color: white;
+    cursor: pointer;
+    
+}
+.detail{
+    display: flex;
+    gap: 50px;
+width: 100%;
+align-items: center;
+justify-content: center;
+}
+
+.me , .computer{
+    display: flex;
+    gap: 25px;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+margin-top: 50px;
+flex-direction: column;
+
+}
+
+
+.notification{
+    display: flex;
+    gap: 30px;
+width: 100%;
+align-items: center;
+justify-content: center;
+margin-top: 30px;
+flex-direction: column;
+}
+
+.messege{
+    background-color: rgb(138, 135, 135);
+    color: white;
+    padding: 15px;
+    font-weight: 600;
+    font-size: 18px;
+    border-radius: 20px;
+}
+
+.reset{
+    background-color: rgb(11, 11, 11);
+    color: white;
+    padding: 15px 20px;
+    font-weight: 400;
+    font-size: 18px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+.reset:hover{
+     cursor: pointer;
+    outline: 2px solid black;
+    background-color: rgb(58, 57, 57);
+}
