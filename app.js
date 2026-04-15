@@ -83,7 +83,7 @@ else{
 choice.forEach((c)=>{
     c.addEventListener("click", (d)=>{
         // console.log(d.target.id)
-let uc = c.getAttribute.id
+let uc = d.target.id
         ran(uc);
         // winn.forEach((w)=>{
         //     console.log(w[0].id ,w[1].id)
